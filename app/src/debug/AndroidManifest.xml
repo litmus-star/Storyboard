@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- 기기 테스트가 화면 일부만 띄울 때 쓴다. 배포용에는 들어가지 않는다. -->
+        <activity android:name="androidx.activity.ComponentActivity" />
+    </application>
+</manifest>

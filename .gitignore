@@ -1,0 +1,28 @@
+# 빌드 결과와 도구가 만드는 파일
+.gradle/
+.idea/
+.kotlin/
+.cxx/
+build/
+captures/
+*.iml
+/apk/
+*.apk
+*.aab
+
+# PC마다 다르거나 공개하면 안 되는 파일
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# 기록, 화면 캡처, 앱에서 만든 작업물
+*.log
+*.hprof
+*.tmp
+.DS_Store
+Thumbs.db
+/*.png
+/*.jpg
+/*.pdf
+*.storyboard

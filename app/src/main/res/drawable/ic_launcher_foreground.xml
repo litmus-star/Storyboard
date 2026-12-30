@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 양식의 Video 칸(굵은 테두리) 두 개와 옆의 메모 줄 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M32,35h26v17h-26z M32,56h26v17h-26z"
+        android:strokeWidth="4"
+        android:strokeColor="#000000" />
+    <path
+        android:pathData="M65,38h13 M65,44h9 M65,59h13 M65,65h9"
+        android:strokeWidth="3"
+        android:strokeColor="#000000" />
+</vector>
